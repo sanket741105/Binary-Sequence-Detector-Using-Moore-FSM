@@ -1,0 +1,6 @@
+# Icarus Verilog simulation and output files
+*.vvp
+*.vcd
+*.gtkw
+testbench
+testbench.exe
